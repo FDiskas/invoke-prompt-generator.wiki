@@ -1,1 +1,2 @@
 [Invoke AI MiniMax H3 About](https://invoke.ai/users-guide/video-generation/minimax-h3)
+[Prompts for miniMax H3 examples](https://app.artificialstudio.ai/articles/prompts-for-minimax-h3-examples-tutorial)
